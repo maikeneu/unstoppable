@@ -1,0 +1,57 @@
+/* Nur Startseite: ergänzt style.css um den Aufbau Abschnitt für Abschnitt */
+body{overflow-x:clip}section{overflow:clip}
+.text .vor{color:var(--kupfer);margin-top:0}
+.text .vor+h2{margin-top:0}
+.zart,.knopf{min-height:44px}
+.vor{font:italic 400 clamp(24px,2.6vw,32px)/1.2 "Instrument Serif",Georgia,serif;color:var(--kupfer);margin-bottom:10px}
+.claim{font-size:19px;font-weight:600;color:var(--tief);margin-bottom:16px}
+.claim span{color:var(--kupfer)}
+.start{padding-bottom:0}
+.name{font:400 17.4vw/.8 "Instrument Serif",Georgia,serif;letter-spacing:-.045em;text-align:center;white-space:nowrap;margin:64px 0 0;padding-bottom:.13em;color:var(--tinte)}
+/* Foto liegt auf einer Farbfläche, die bis an den Rand läuft */
+.bild{position:relative;padding:56px 0}
+.bild::before{content:"";position:absolute;top:0;bottom:112px;width:60vw;border-radius:0 28px 28px 0;right:24%;background:radial-gradient(70% 80% at 80% 20%,#efb98d,transparent 70%),linear-gradient(135deg,#8a4214,#c96b2c 55%,#e29a63)}
+.bild.re::before{right:auto;left:24%;border-radius:28px 0 0 28px;background:radial-gradient(70% 80% at 20% 80%,#fbeede,transparent 70%),linear-gradient(135deg,#e29a63,#ecd2b4 60%,#ece2d2)}
+.bild img{position:relative;width:min(400px,82%);margin-left:auto;border:8px solid var(--creme);border-radius:28px}
+.bild.re img{margin-left:0;margin-right:auto}
+.bogen{background:#fff;border-radius:50% 50% 0 0/110px 110px 0 0;padding-top:130px;text-align:center}
+.bogen h2{font-size:clamp(38px,5.6vw,70px);max-width:15em;margin-inline:auto}
+.bogen .lead{margin-inline:auto}
+.weiss{background:#fff}
+.passt{list-style:none;margin:14px 0 0;padding:0}
+.passt li{padding:16px 0;border-bottom:1px solid var(--linie)}
+.passt li:last-child{border:0}
+.text h3{margin-top:36px}
+.satz{font:400 clamp(28px,3.2vw,40px)/1.12 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;color:var(--tief)!important}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.paar>div{border-radius:28px;padding:44px 42px 34px;background:var(--band)}
+.paar>div:last-child{background:linear-gradient(135deg,#8a4214,#b5562e);color:#fff}
+.paar>div:last-child li{border-color:rgba(255,255,255,.28)}
+.dunkel{background:var(--tinte);color:#fcfaf7}
+.dunkel h2{max-width:14em}
+.dunkel .zitate{grid-template-columns:1fr 1fr;gap:56px;margin-top:52px}
+.dunkel .zitat p{color:#fcfaf7;font-size:clamp(23px,2.2vw,28px)}
+.dunkel .zitat footer{color:#e8a878}
+.dunkel .zart{background:none;color:#fcfaf7;border-color:rgba(252,250,247,.4)}
+.gruppe{background:radial-gradient(60% 120% at 10% 0,#f6d9bd,transparent 70%),#ece2d2}
+.wege{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.wege a{display:flex;flex-direction:column;background:var(--karte);border:1px solid var(--linie);border-radius:22px;padding:28px 24px;color:var(--tinte);text-decoration:none}
+.wege a:hover{border-color:var(--tief)}
+.wege p{font-size:16px;line-height:1.5;color:var(--leise);margin:10px 0 24px}
+.wege b{margin-top:auto;font-weight:600;font-size:15px;color:var(--tief)}
+.schluss{text-align:center;background:radial-gradient(60% 90% at 50% 100%,rgba(226,154,99,.38),transparent 72%)}
+.schluss h2{font-size:clamp(48px,8vw,104px);line-height:.98}
+.schluss .lead{margin-inline:auto}.schluss .knoepfe{justify-content:center}
+@media(max-width:1020px){.wege{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){
+.start{padding-top:0}
+.start .zwei{gap:24px}
+.start img.foto{order:-1;width:calc(100% + 44px);max-width:none;margin:0 -22px;height:300px;aspect-ratio:auto;object-position:50% 12%;border-radius:0;box-shadow:none}
+.name{margin-top:44px}
+.bild{padding:34px 0}.bild::before{width:100vw;bottom:80px}
+.zwei.um>.bild:first-child{order:0}
+.bogen{border-radius:50% 50% 0 0/46px 46px 0 0;padding-top:84px}
+.paar,.dunkel .zitate{grid-template-columns:1fr}.paar>div{padding:32px 26px 20px}
+.knoepfe .knopf,.knoepfe .zart{width:100%;text-align:center}}
+@media(min-width:561px) and (max-width:820px){.start img.foto{height:440px}}
+@media(max-width:560px){.wege{grid-template-columns:1fr}.wege p{margin-bottom:16px}}
