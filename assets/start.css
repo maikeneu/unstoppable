@@ -8,6 +8,7 @@ body{overflow-x:clip}section{overflow:clip}
 .claim span{color:var(--kupfer)}
 .start{padding-bottom:0}
 .name{font:400 17.4vw/.8 "Instrument Serif",Georgia,serif;letter-spacing:-.045em;text-align:center;white-space:nowrap;margin:64px 0 0;padding-bottom:.13em;color:var(--tinte)}
+.slogan{font:italic 400 clamp(26px,4.6vw,66px)/1.1 "Instrument Serif",Georgia,serif;color:var(--kupfer);text-align:center;margin:18px 22px 0;padding-bottom:56px}
 /* Foto liegt auf einer Farbfläche, die bis an den Rand läuft */
 .bild{position:relative;padding:56px 0}
 .bild::before{content:"";position:absolute;top:0;bottom:112px;width:60vw;border-radius:0 28px 28px 0;right:24%;background:radial-gradient(70% 80% at 80% 20%,#efb98d,transparent 70%),linear-gradient(135deg,#8a4214,#c96b2c 55%,#e29a63)}
