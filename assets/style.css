@@ -103,3 +103,4 @@ section{padding:64px 0}.start{padding:36px 0 60px}
 .start .knoepfe .knopf,.start .knoepfe .zart{width:100%;text-align:center}
 .film{border-radius:18px;margin-inline:-10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .zeig{opacity:1;transform:none}*{transition:none!important}}
+.artikel h3{margin-top:1.7em}
