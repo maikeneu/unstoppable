@@ -104,3 +104,4 @@ section{padding:64px 0}.start{padding:36px 0 60px}
 .film{border-radius:18px;margin-inline:-10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .zeig{opacity:1;transform:none}*{transition:none!important}}
 .artikel h3{margin-top:1.7em}
+.karte .nr{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--tief)}
