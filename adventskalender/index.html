@@ -48,19 +48,19 @@
   --stein: #c9c1b6;
   --tinte: #211b17;
   --onyx: #211b17;
-  --terrakotta: #b5562e;
+  --terrakotta: #964722;
   --terrakotta-tief: #9a4424;
-  --kupfer-dunkel: #8a4214;
-  --kupfer-hell: #c96b2c;
+  --kupfer-dunkel: #76381a;
+  --kupfer-hell: #a9542b;
   --weiss: #ffffff;
   --tinte-72: rgba(33, 27, 23, 0.72);
   --tinte-60: rgba(33, 27, 23, 0.6);
   --tinte-28: rgba(33, 27, 23, 0.28);
   --haarlinie: rgba(33, 27, 23, 0.1);
-  --kupfer: linear-gradient(135deg, #8a4214, #b5562e 62%, #bd5c2e);
-  --kupfer-text: linear-gradient(135deg, #8a4214, #b5562e 45%, #c96b2c);
+  --kupfer: linear-gradient(135deg, #76381a, #964722 62%, #bd5c2e);
+  --kupfer-text: linear-gradient(135deg, #76381a, #964722 45%, #a9542b);
   --schatten-karte: 0 50px 40px rgba(33, 27, 23, 0.02), 0 20px 40px rgba(33, 27, 23, 0.05), 0 3px 10px rgba(33, 27, 23, 0.07);
-  --schatten-bild: 0 50px 40px rgba(138, 66, 20, 0.05), 0 24px 44px rgba(33, 27, 23, 0.10), 0 4px 12px rgba(33, 27, 23, 0.08);
+  --schatten-bild: 0 50px 40px rgba(118, 56, 26, 0.05), 0 24px 44px rgba(33, 27, 23, 0.10), 0 4px 12px rgba(33, 27, 23, 0.08);
   --schrift-titel: 'Instrument Serif', Georgia, serif;
   --schrift-text: 'Inter', system-ui, sans-serif;
   --schrift-hand: 'Reenie Beanie', cursive;
@@ -77,7 +77,7 @@
 html, body { margin: 0; }
 html.gesperrt { overflow: hidden; }
 body {
-  background: radial-gradient(60% 420px at 16% 0, rgba(226, 154, 99, 0.22), transparent 70%), radial-gradient(52% 360px at 88% 0, rgba(201, 107, 44, 0.10), transparent 70%), var(--leinwand);
+  background: radial-gradient(60% 420px at 16% 0, rgba(197, 138, 98, 0.22), transparent 70%), radial-gradient(52% 360px at 88% 0, rgba(169, 84, 43, 0.10), transparent 70%), var(--leinwand);
   background-repeat: no-repeat;
   color: var(--text); font-family: var(--schrift-text); font-size: 16px; line-height: 1.6; overflow-x: hidden;
 }
@@ -117,7 +117,7 @@ h2 { font-size: 38px; line-height: 1.04; margin-top: 12px; }
 .tuerchen:focus-visible, .button:focus-visible, summary:focus-visible { outline: 2px solid var(--terrakotta); outline-offset: 2px; }
 
 
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 26px; border: 0; border-radius: 9999px; background: var(--kupfer); color: var(--weiss); font-family: var(--schrift-text); font-weight: 600; font-size: 15px; line-height: 1.2; text-decoration: none; cursor: pointer; box-shadow: 0 14px 34px -14px rgba(138, 66, 20, 0.8); transition: transform 0.25s var(--weich); }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 26px; border: 0; border-radius: 9999px; background: var(--kupfer); color: var(--weiss); font-family: var(--schrift-text); font-weight: 600; font-size: 15px; line-height: 1.2; text-decoration: none; cursor: pointer; box-shadow: 0 14px 34px -14px rgba(118, 56, 26, 0.8); transition: transform 0.25s var(--weich); }
 .button:hover { transform: translateY(-2px); }
 .button .pfeil { transition: transform 0.25s var(--weich); }
 .button:hover .pfeil { transform: translateX(5px); }
@@ -371,7 +371,7 @@ details p { margin: 0 0 18px; }
 .tuerchen { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .rahmen { position: absolute; inset: 0 0 12% 0; border-radius: 5px; background: var(--elfenbein); box-shadow: 0 3px 6px rgba(33, 27, 23, 0.24); transition: box-shadow 0.5s var(--weich); }
 .glas { position: absolute; inset: 3px; border-radius: 3px; overflow: hidden; background: #1c1612; perspective: 260px; }
-.licht { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(90% 80% at 50% 40%, #fdf0d8 0%, #f3c98f 58%, #e29a63 100%); }
+.licht { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(90% 80% at 50% 40%, #fdf0d8 0%, #f3c98f 58%, #c58a62 100%); }
 .glyphe { width: 58%; height: auto; fill: none; stroke: var(--tinte); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transform: scale(0.7); transition: opacity 0.4s 0.25s, transform 0.5s 0.25s var(--weich); }
 .glyphe .voll { fill: var(--tinte); stroke: none; }
 .glyphe .halb { fill: rgba(33, 27, 23, 0.22); stroke: none; }
@@ -418,7 +418,7 @@ details p { margin: 0 0 18px; }
 .f-gaube .sims { display: none; }
 
 
-.tuerchen:not(.zu):not(.offen) .rahmen { box-shadow: 0 0 0 2px rgba(226, 154, 99, 0.7), 0 0 16px 3px rgba(240, 180, 110, 0.6); }
+.tuerchen:not(.zu):not(.offen) .rahmen { box-shadow: 0 0 0 2px rgba(197, 138, 98, 0.7), 0 0 16px 3px rgba(240, 180, 110, 0.6); }
 .tuerchen:not(.zu):not(.offen) .fl { transform: rotateY(-24deg); }
 .tuerchen:not(.zu):not(.offen) .fr { transform: rotateY(24deg); }
 .tuerchen:not(.zu):not(.offen):hover .fl, .tuerchen:not(.zu):not(.offen):focus-visible .fl { transform: rotateY(-48deg); }
@@ -429,7 +429,7 @@ details p { margin: 0 0 18px; }
 .tuerchen.offen .fr { transform: rotateY(74deg); }
 .tuerchen.offen .glyphe { opacity: 1; transform: none; }
 .tuerchen.offen .zahl { background: var(--terrakotta-tief); }
-@keyframes gluehen { 0%, 100% { box-shadow: 0 0 0 2px rgba(226, 154, 99, 0.7), 0 0 12px 2px rgba(240, 180, 110, 0.5); } 50% { box-shadow: 0 0 0 2px rgba(226, 154, 99, 0.95), 0 0 26px 8px rgba(246, 201, 141, 0.85); } }
+@keyframes gluehen { 0%, 100% { box-shadow: 0 0 0 2px rgba(197, 138, 98, 0.7), 0 0 12px 2px rgba(240, 180, 110, 0.5); } 50% { box-shadow: 0 0 0 2px rgba(197, 138, 98, 0.95), 0 0 26px 8px rgba(246, 201, 141, 0.85); } }
 .haus .tuerchen:focus-visible { outline: 2px solid var(--tinte); outline-offset: 3px; border-radius: 6px; }
 
 @media (min-width: 900px) {
@@ -451,7 +451,7 @@ details p { margin: 0 0 18px; }
 #konfetti { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none; }
 .kino { position: fixed; z-index: 5; pointer-events: none; perspective: 600px; transform-origin: center; transition: transform 0.62s cubic-bezier(0.7, 0, 0.3, 1), opacity 0.3s ease; }
 .kino-licht, .kino-blatt { position: absolute; inset: 0; border-radius: 10px; }
-.kino-licht { background: radial-gradient(90% 80% at 50% 40%, #fdf0d8 0%, #f3c98f 70%, #e29a63 100%); }
+.kino-licht { background: radial-gradient(90% 80% at 50% 40%, #fdf0d8 0%, #f3c98f 70%, #c58a62 100%); }
 .kino-blatt { display: grid; place-items: center; background: linear-gradient(135deg, #3d3029, #211915); box-shadow: inset 0 0 0 3px var(--elfenbein); transform-origin: left center; transition: transform 0.55s cubic-bezier(0.6, 0, 0.3, 1); }
 .kino-blatt .zahl { font-family: var(--schrift-titel); font-size: 30px; letter-spacing: -0.03em; color: var(--elfenbein); }
 .kino.auf .kino-blatt { transform: rotateY(-105deg); }
@@ -565,9 +565,9 @@ html.taucht main { transform: scale(0.955); opacity: 0.5; }
 
 .ambient { position: sticky; top: 0; z-index: 0; height: 100vh; margin-bottom: -100vh; overflow: hidden; pointer-events: none; }
 .ambient i { position: absolute; width: 95vmax; height: 95vmax; max-width: 900px; max-height: 900px; border-radius: 50%; animation: treiben 24s ease-in-out infinite alternate; }
-.ambient i:nth-child(1) { left: -45%; top: -18%; background: radial-gradient(closest-side, rgba(226, 154, 99, 0.24), rgba(226, 154, 99, 0)); }
+.ambient i:nth-child(1) { left: -45%; top: -18%; background: radial-gradient(closest-side, rgba(197, 138, 98, 0.24), rgba(197, 138, 98, 0)); }
 .ambient i:nth-child(2) { right: -55%; top: 22%; background: radial-gradient(closest-side, rgba(234, 220, 204, 0.8), rgba(234, 220, 204, 0)); animation-duration: 31s; animation-delay: -9s; }
-.ambient i:nth-child(3) { left: -30%; bottom: -40%; background: radial-gradient(closest-side, rgba(201, 107, 44, 0.12), rgba(201, 107, 44, 0)); animation-duration: 27s; animation-delay: -15s; }
+.ambient i:nth-child(3) { left: -30%; bottom: -40%; background: radial-gradient(closest-side, rgba(169, 84, 43, 0.12), rgba(169, 84, 43, 0)); animation-duration: 27s; animation-delay: -15s; }
 @keyframes treiben { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(14%, 10%, 0) scale(1.18); } }
 .tuer-inhalt { position: relative; z-index: 1; }
 
@@ -645,9 +645,9 @@ details[open] > p { animation: ein var(--b14) var(--reel-ease) both; }
   --sand-edel: #f4e8db;
   --espresso: #262220;
   --mokka: #3a3330;
-  --kupfer-licht: #e29a63;
+  --kupfer-licht: #c58a62;
 }
-body { background: radial-gradient(60% 420px at 16% 0, rgba(226, 154, 99, 0.12), transparent 70%), radial-gradient(52% 360px at 88% 0, rgba(201, 107, 44, 0.05), transparent 70%), var(--leinwand); background-repeat: no-repeat; }
+body { background: radial-gradient(60% 420px at 16% 0, rgba(197, 138, 98, 0.12), transparent 70%), radial-gradient(52% 360px at 88% 0, rgba(169, 84, 43, 0.05), transparent 70%), var(--leinwand); background-repeat: no-repeat; }
 .held h1, .tuer-inhalt h2 { letter-spacing: -0.025em; }
 .held .einstieg { max-width: 30em; }
 
@@ -663,14 +663,14 @@ body { background: radial-gradient(60% 420px at 16% 0, rgba(226, 154, 99, 0.12),
 .kalender-rahmen .rundsticker::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; border: 1px solid rgba(251, 244, 236, 0.32); }
 
 
-.ambient i:nth-child(1) { background: radial-gradient(closest-side, rgba(226, 154, 99, 0.16), rgba(226, 154, 99, 0)); }
-.ambient i:nth-child(3) { background: radial-gradient(closest-side, rgba(201, 107, 44, 0.08), rgba(201, 107, 44, 0)); }
+.ambient i:nth-child(1) { background: radial-gradient(closest-side, rgba(197, 138, 98, 0.16), rgba(197, 138, 98, 0)); }
+.ambient i:nth-child(3) { background: radial-gradient(closest-side, rgba(169, 84, 43, 0.08), rgba(169, 84, 43, 0)); }
 .t-zahl::after { left: 24%; right: 24%; bottom: -14px; height: 3px; }
 .alias { font-size: 19px; }
 
 
 .klartext { position: relative; margin: 30px 0 0; padding: 30px 26px 16px; border-radius: 26px; overflow: hidden; color: var(--creme);
-  background: radial-gradient(90% 70% at 100% 100%, rgba(226, 154, 99, 0.17), transparent 70%), radial-gradient(120% 100% at 0 0, #473b36 0%, #2c2623 48%, #221e1c 100%);
+  background: radial-gradient(90% 70% at 100% 100%, rgba(197, 138, 98, 0.17), transparent 70%), radial-gradient(120% 100% at 0 0, #473b36 0%, #2c2623 48%, #221e1c 100%);
   box-shadow: inset 0 0 0 1px rgba(251, 244, 236, 0.09), 0 34px 50px -28px rgba(38, 34, 32, 0.6), 0 10px 22px rgba(38, 34, 32, 0.16); }
 .klartext .aussage { margin: 0; font-family: var(--schrift-titel); font-size: 30px; line-height: 1.12; letter-spacing: -0.015em; text-align: left; text-wrap: balance; color: var(--creme); }
 .klartext .aussage em { font-style: italic; color: var(--kupfer-licht); }

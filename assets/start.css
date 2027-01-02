@@ -11,8 +11,8 @@ body{overflow-x:clip}section{overflow:clip}
 .slogan{font:italic 400 clamp(26px,4.6vw,66px)/1.1 "Instrument Serif",Georgia,serif;color:var(--kupfer);text-align:center;margin:18px 22px 0;padding-bottom:56px}
 /* Foto liegt auf einer Farbfläche, die bis an den Rand läuft */
 .bild{position:relative;padding:56px 0}
-.bild::before{content:"";position:absolute;top:0;bottom:112px;width:60vw;border-radius:0 28px 28px 0;right:24%;background:radial-gradient(70% 80% at 80% 20%,#efb98d,transparent 70%),linear-gradient(135deg,#8a4214,#c96b2c 55%,#e29a63)}
-.bild.re::before{right:auto;left:24%;border-radius:28px 0 0 28px;background:radial-gradient(70% 80% at 20% 80%,#fbeede,transparent 70%),linear-gradient(135deg,#e29a63,#ecd2b4 60%,#ece2d2)}
+.bild::before{content:"";position:absolute;top:0;bottom:112px;width:60vw;border-radius:0 28px 28px 0;right:24%;background:radial-gradient(70% 80% at 80% 20%,#d3a17d,transparent 70%),linear-gradient(135deg,#76381a,#a9542b 55%,#c58a62)}
+.bild.re::before{right:auto;left:24%;border-radius:28px 0 0 28px;background:radial-gradient(70% 80% at 20% 80%,#f7eee4,transparent 70%),linear-gradient(135deg,#c58a62,#e5d3c0 60%,#ebe3d8)}
 .bild img{position:relative;width:min(400px,82%);margin-left:auto;border:8px solid var(--creme);border-radius:28px}
 .bild.re img{margin-left:0;margin-right:auto}
 .bogen{background:#fff;border-radius:50% 50% 0 0/110px 110px 0 0;padding-top:130px;text-align:center}
@@ -26,21 +26,21 @@ body{overflow-x:clip}section{overflow:clip}
 .satz{font:400 clamp(28px,3.2vw,40px)/1.12 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;color:var(--tief)!important}
 .paar{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .paar>div{border-radius:28px;padding:44px 42px 34px;background:var(--band)}
-.paar>div:last-child{background:linear-gradient(135deg,#8a4214,#b5562e);color:#fff}
+.paar>div:last-child{background:linear-gradient(135deg,#76381a,#964722);color:#fff}
 .paar>div:last-child li{border-color:rgba(255,255,255,.28)}
 .dunkel{background:var(--tinte);color:#fcfaf7}
 .dunkel h2{max-width:14em}
 .dunkel .zitate{grid-template-columns:1fr 1fr;gap:56px;margin-top:52px}
 .dunkel .zitat p{color:#fcfaf7;font-size:clamp(23px,2.2vw,28px)}
-.dunkel .zitat footer{color:#e8a878}
+.dunkel .zitat footer{color:#d9a27c}
 .dunkel .zart{background:none;color:#fcfaf7;border-color:rgba(252,250,247,.4)}
-.gruppe{background:radial-gradient(60% 120% at 10% 0,#f6d9bd,transparent 70%),#ece2d2}
+.gruppe{background:radial-gradient(60% 120% at 10% 0,#eddac8,transparent 70%),#ebe3d8}
 .wege{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
 .wege a{display:flex;flex-direction:column;background:var(--karte);border:1px solid var(--linie);border-radius:22px;padding:28px 24px;color:var(--tinte);text-decoration:none}
 .wege a:hover{border-color:var(--tief)}
 .wege p{font-size:16px;line-height:1.5;color:var(--leise);margin:10px 0 24px}
 .wege b{margin-top:auto;font-weight:600;font-size:15px;color:var(--tief)}
-.schluss{text-align:center;background:radial-gradient(60% 90% at 50% 100%,rgba(226,154,99,.38),transparent 72%)}
+.schluss{text-align:center;background:radial-gradient(60% 90% at 50% 100%,rgba(197,138,98,.38),transparent 72%)}
 .schluss h2{font-size:clamp(48px,8vw,104px);line-height:.98}
 .schluss .lead{margin-inline:auto}.schluss .knoepfe{justify-content:center}
 @media(max-width:1020px){.wege{grid-template-columns:1fr 1fr}}
